@@ -90,6 +90,14 @@ const PORTFOLIO = {
       live: "",
     },
     {
+      title: "Library REST API",
+      description:
+        "A RESTful API for managing books and authors with relational SQLite schema, search/filter/pagination, request validation, centralized error handling, and Jest + Supertest integration tests.",
+      tags: ["Node.js", "Express", "SQLite", "Jest"],
+      github: "https://github.com/benjamin26886/library-api",
+      live: "",
+    },
+    {
       title: "Developer Portfolio",
       description:
         "A fast, responsive, zero-dependency personal portfolio website featuring a custom HTML5 Canvas particle network, dynamic content data model, and scroll reveal animations.",
