@@ -28,7 +28,7 @@ const PORTFOLIO = {
 
   stats: [
     { value: "6+", label: "Projects built" },
-    { value: "10+", label: "Technologies" },
+    { value: "25+", label: "Technologies" },
     { value: "∞", label: "Curiosity" },
   ],
 
@@ -38,34 +38,57 @@ const PORTFOLIO = {
      If no icon exists, leave it out and the first letters will be shown instead. */
   skills: [
     {
-      category: "Languages",
+      category: "Cloud & Infrastructure",
       items: [
-        { name: "JavaScript", icon: "javascript" },
-        { name: "Python", icon: "python" },
-        { name: "Java", icon: "java" },
-        { name: "SQL", icon: "azuresqldatabase" },
-        { name: "HTML5", icon: "html5" },
-        { name: "CSS3", icon: "css3" },
-      ],
-    },
-    {
-      category: "Frameworks & Databases",
-      items: [
-        { name: "React", icon: "react" },
-        { name: "Node.js", icon: "nodejs" },
-        { name: "Express", icon: "express" },
-        { name: "SQLite", icon: "sqlite" },
-      ],
-    },
-    {
-      category: "Tools & Workflow",
-      items: [
-        { name: "Git", icon: "git" },
+        { name: "Docker", icon: "docker" },
+        { name: "Kubernetes", icon: "kubernetes" },
+        { name: "Terraform", icon: "terraform" },
+        { name: "Ansible", icon: "ansible" },
+        { name: "Jenkins", icon: "jenkins" },
+        { name: "AWS", icon: "amazonwebservices" },
+        { name: "GitLab CI/CD", icon: "gitlab" },
         { name: "GitHub", icon: "github" },
-        { name: "VS Code", icon: "vscode" },
-        { name: "Maven", icon: "maven" },
-        { name: "Vite", icon: "vitejs" },
-        { name: "Jest", icon: "jest" },
+        { name: "Git", icon: "git" },
+        { name: "Linux", icon: "linux" },
+        { name: "Bash", icon: "bash" },
+      ],
+    },
+    {
+      category: "Backend & Integration",
+      items: [
+        { name: "Java", icon: "java" },
+        { name: "Spring Boot", icon: "spring" },
+        { name: "REST APIs", icon: "openapi" },
+        { name: "JPA/Hibernate", icon: "hibernate" },
+        { name: "SQL", icon: "azuresqldatabase" },
+        { name: "Multithreading" },
+      ],
+    },
+    {
+      category: "Frontend",
+      items: [
+        { name: "React.js", icon: "react" },
+        { name: "Angular", icon: "angular" },
+        { name: "HTML/CSS", icon: "html5" },
+      ],
+    },
+    {
+      category: "Other Languages",
+      items: [
+        { name: "Python", icon: "python" },
+        { name: "JavaScript", icon: "javascript" },
+        { name: "C#", icon: "csharp" },
+      ],
+    },
+    {
+      category: "Core CS & Architecture",
+      items: [
+        { name: "Data Structures & Algorithms" },
+        { name: "Object-Oriented Programming (OOP)" },
+        { name: "Operating Systems" },
+        { name: "Networking" },
+        { name: "Database Management" },
+        { name: "Layered MVC Architecture" },
       ],
     },
   ],

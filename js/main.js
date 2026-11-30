@@ -51,7 +51,16 @@
           ${cat.items
             .map(
               (s) => `<div class="skill">${
-                s.icon ? `<i class="devicon-${esc(s.icon)}-plain colored devicon-${esc(s.icon)}-original"></i>` : `<div class="fallback">${esc(s.name.slice(0, 2))}</div>`
+                s.icon
+                  ? `<i class="devicon-${esc(s.icon)}-plain colored devicon-${esc(s.icon)}-original colored devicon-${esc(s.icon)}-plain-wordmark colored"></i>`
+                  : `<div class="fallback">${esc(
+                      s.name
+                        .split(/[\s/&()-]+/)
+                        .filter(Boolean)
+                        .slice(0, 2)
+                        .map((w) => w[0].toUpperCase())
+                        .join("") || s.name.slice(0, 2)
+                    )}</div>`
               }<span>${esc(s.name)}</span></div>`
             )
             .join("")}
