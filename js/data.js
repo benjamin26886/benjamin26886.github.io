@@ -96,6 +96,15 @@ const PORTFOLIO = {
   /* ---- PROJECTS ---- */
   projects: [
     {
+      title: "Cloud Expense Tracker — DevOps",
+      description:
+        "A multi-tier Expense Tracker REST API (FastAPI, PostgreSQL, Redis) engineered as an end-to-end AWS Cloud & DevOps project with Docker, modular Terraform IaC, Ansible server hardening, and CI/CD pipelines via Jenkins and GitHub Actions.",
+      tags: ["AWS", "Terraform", "Docker", "Ansible", "Jenkins", "FastAPI"],
+      github: "https://github.com/benjamin26886/cloud-expense-tracker-devops",
+      live: "",
+      featured: true,
+    },
+    {
       title: "Kanban Task Manager",
       description:
         "An accessible, dependency-free Kanban board with drag-and-drop columns, keyboard navigation, due-date badges, search/filtering, dark mode, and localStorage persistence.",
