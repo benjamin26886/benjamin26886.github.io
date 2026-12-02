@@ -130,6 +130,14 @@ const PORTFOLIO = {
       live: "",
     },
     {
+      title: "Bank Account System",
+      description:
+        "A Java 17 console banking system demonstrating object-oriented design — abstract classes, interfaces, polymorphism, custom checked exceptions, BigDecimal money math, and Java Streams analytics.",
+      tags: ["Java 17", "OOP", "Maven", "JUnit 5"],
+      github: "https://github.com/benjamin26886/bank-system-java",
+      live: "",
+    },
+    {
       title: "Developer Portfolio",
       description:
         "A fast, responsive, zero-dependency personal portfolio website featuring a custom HTML5 Canvas particle network, dynamic content data model, and scroll reveal animations.",
