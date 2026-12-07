@@ -179,7 +179,7 @@ const PORTFOLIO = {
     {
       title: "B.S. in Software Engineering / Computer Science",
       org: "Western Governors University (WGU)",
-      period: "In Progress",
+      period: "Completed",
       points: [
         "Coursework in data structures & algorithms, object-oriented programming, relational databases, and full-stack web development.",
         "Building portfolio projects across JavaScript/React, Node.js, Python, Java, and SQL.",
