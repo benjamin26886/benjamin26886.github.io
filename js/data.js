@@ -138,6 +138,15 @@ const PORTFOLIO = {
       live: "",
     },
     {
+      title: "Recipe Finder",
+      description:
+        "A React single-page app powered by TheMealDB API with debounced search, category browsing, random meal discovery, and persistent favorites via custom hooks and React Context.",
+      tags: ["React", "Vite", "React Router", "REST API"],
+      github: "https://github.com/benjamin26886/recipe-finder-react",
+      live: "https://benjamin26886.github.io/recipe-finder-react/",
+      featured: true,
+    },
+    {
       title: "Developer Portfolio",
       description:
         "A fast, responsive, zero-dependency personal portfolio website featuring a custom HTML5 Canvas particle network, dynamic content data model, and scroll reveal animations.",
