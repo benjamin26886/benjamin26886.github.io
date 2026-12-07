@@ -105,6 +105,24 @@ const PORTFOLIO = {
       featured: true,
     },
     {
+      title: "Wallet & Expense Ledger API",
+      description:
+        "A Spring Boot 3 & Java 21 REST API for managing multi-currency wallets and expense ledgers with stateless JWT authentication, deadlock-safe transfers, idempotency, and centralized error handling.",
+      tags: ["Java 21", "Spring Boot", "Spring Security", "JWT", "JPA/Hibernate"],
+      github: "https://github.com/benjamin26886/wallet-ledger-api",
+      live: "",
+      featured: true,
+    },
+    {
+      title: "Inventory & Order Management Service",
+      description:
+        "A Spring Boot REST API for inventory and order management built with Java 17, Spring Data JPA/Hibernate, SQL, optimistic locking, layered MVC architecture, and multithreaded batch order processing.",
+      tags: ["Java 17", "Spring Boot", "JPA/Hibernate", "SQL", "Multithreading"],
+      github: "https://github.com/benjamin26886/inventory-order-service",
+      live: "",
+      featured: true,
+    },
+    {
       title: "Kanban Task Manager",
       description:
         "An accessible, dependency-free Kanban board with drag-and-drop columns, keyboard navigation, due-date badges, search/filtering, dark mode, and localStorage persistence.",
